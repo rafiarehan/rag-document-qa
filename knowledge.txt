@@ -1,0 +1,15 @@
+Admissions: Bright Future University is a fictional university. Admissions open in August every year. Students apply online through the university website.
+
+Attendance: Students must keep at least 75 percent attendance. Students below this limit cannot sit in final exams.
+
+Fees: The semester fee can be paid in two instalments. The first is due at registration and the second before mid-term exams.
+
+Scholarships: Students with a GPA of 3.5 or higher can apply for a merit scholarship that covers 25 percent of the fee.
+
+Library: The library is open from 8 am to 8 pm, Monday to Saturday. Students can borrow three books for two weeks.
+
+Hostel: Hostel rooms are available for students from other cities. Rooms are given on a first come, first served basis.
+
+Transport: University buses run from main areas of the city to the campus every morning and evening.
+
+Courses: The university offers online programming courses in Python and web development.
